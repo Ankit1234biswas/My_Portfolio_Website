@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Ankit Biswas for technology, web development, cybersecurity and business opportunities.">
+
+    <title>Contact | Ankit Biswas</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <span>&lt;</span>AB<span>/&gt;</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <nav id="navMenu">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="experience.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+
+    </nav>
+
+</header>
+
+
+<main class="page">
+
+    <section class="page-header">
+
+        <p class="eyebrow">LET'S CONNECT</p>
+
+        <h1>
+            Get In <span>Touch</span>
+        </h1>
+
+        <p>
+            Have a project, opportunity or collaboration in mind?
+            Let's talk.
+        </p>
+
+    </section>
+
+
+    <section class="contact-grid">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <h2>
+                Let's build something useful.
+            </h2>
+
+            <p>
+                I'm open to technology projects, software opportunities,
+                business collaborations and professional opportunities.
+            </p>
+
+
+            <div class="contact-item">
+
+                <div>
+                    <i class="fas fa-envelope"></i>
+                </div>
+
+                <div>
+                    <span>Email</span>
+
+                    <a href="mailto:ankitbiswas.tech@gmail.com">
+                        ankitbiswas.tech@gmail.com
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <div>
+                    <i class="fas fa-location-dot"></i>
+                </div>
+
+                <div>
+                    <span>Location</span>
+                    <strong>Assam, India</strong>
+                </div>
+
+            </div>
+
+
+            <div class="contact-socials">
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="#" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORMSPREE CONTACT FORM -->
+
+        <div>
+
+            <form
+                id="contactForm"
+                action="https://formspree.io/f/myegqwpd"
+                method="POST"
+                class="contact-form"
+            >
+
+                <label for="name">
+                    Your Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    autocomplete="name"
+                    required
+                >
+
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="email"
+                    required
+                >
+
+
+                <label for="subject">
+                    Subject
+                </label>
+
+                <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="What is this regarding?"
+                    required
+                >
+
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="7"
+                    placeholder="Tell me about your project or opportunity..."
+                    required
+                ></textarea>
+
+
+                <!-- Optional spam honeypot -->
+
+                <input
+                    type="text"
+                    name="_gotcha"
+                    tabindex="-1"
+                    autocomplete="off"
+                    style="display:none"
+                >
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                    id="submitButton"
+                >
+
+                    <span id="submitText">
+                        Send Message
+                    </span>
+
+                    <i class="fas fa-paper-plane"></i>
+
+                </button>
+
+
+                <!-- Status messages -->
+
+                <div
+                    id="formStatus"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+            </form>
+
+        </div>
+
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-content">
+
+        <p>
+            © 2026 Ankit Biswas
+        </p>
+
+        <p>
+            Let's connect.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
